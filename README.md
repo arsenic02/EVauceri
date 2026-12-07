@@ -151,7 +151,7 @@ The voucher lifecycle, from request to check-out:
 
 ### Prerequisites
 
-* [Node.js](https://nodejs.org/) (v18 or higher) and npm
+* [Node.js](https://nodejs.org/) 16.20.1 or higher (LTS recommended) and npm
 * A [MongoDB](https://www.mongodb.com/) database — either a **MongoDB Atlas** cluster or a local instance
 
 ### 1. Backend (server)
